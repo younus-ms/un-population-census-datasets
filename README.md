@@ -1,5 +1,8 @@
 # تعدادات الأمم المتحدة — UN population census datasets
 
+**أسئلة يجيبها:** أي البلدان نشرت تعدادها؟ وما الذي يبقى غير منشور؟
+**Questions it answers:** Which countries published their census, and what stays unpublished?
+
 > **البيانات غير مضمّنة في هذا المستودع** — ترخيص المصدر لا يسمح بإعادة توزيع البيانات. الكود وسكربتات البناء والتحليلات موجودة كاملة، وطريقة تنزيل البيانات من المصدر مشروحة في قسم تحديث البيانات أدناه.
 > **The data is not included in this repository** — the source licence does not permit redistribution. The code, build scripts and analyses are complete; how to fetch the data yourself is described in the data-refresh section below.
 
@@ -114,3 +117,17 @@ python3 build/make_analyses.py  # data.json  -> out/analyses.json
 python3 build/make_app.py       # -> dist/UN-Census.html
 python3 build/verify.py         # independent check against a real browser
 ```
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build/extract.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build/extract.py` to run after fetching the data from the source.
